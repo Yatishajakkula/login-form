@@ -5,14 +5,14 @@ function LoginForm() {
 
   const [isSignup, setIsSignup] = useState(false);
 
-  // login
+
   const [loginEmail, setLoginEmail] = useState("");
   const [loginPassword, setLoginPassword] = useState("");
   const [loginEmailError, setLoginEmailError] = useState("");
   const [loginPasswordError, setLoginPasswordError] = useState("");
   const [loginGeneralError, setLoginGeneralError] = useState("");
 
-  // signup
+
   const [name, setName] = useState("");
   const [signupEmail, setSignupEmail] = useState("");
   const [signupPassword, setSignupPassword] = useState("");
